@@ -1,0 +1,30 @@
+@baseURL = http://localhost:3000
+@id_do_usuario = 6b09c333de82a1f4b88d358c
+
+### 1. Criar um novo usuário (POST)
+POST {{baseURL}}/usuarios
+Content-Type: application/json
+    
+{
+      "nome": "Kaue Siqueira",
+      "idade": 22,
+      "email": "kaue2@email.com"
+}
+    
+### 2. Obter todos os usuários (GET)
+GET {{baseURL}}/usuarios
+Content-Type: application/json
+    
+### 3. Atualizar um usuário existente (PUT)
+PUT {{baseURL}}/usuarios/{{id_do_usuario}}
+Content-Type: application/json
+    
+{
+      "nome": "Kaue Siqueira",
+      "idade": 22,
+      "email": "kaue.silva@exemplo.com"
+}
+    
+### 4. Deletar um usuário (DELETE)
+DELETE {{baseURL}}/usuarios/{{id_do_usuario}}
+Content-Type: application/json

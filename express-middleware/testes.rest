@@ -1,0 +1,15 @@
+### Teste da rota GET /
+GET http://localhost:3000/
+
+### Teste da rota GET /sobre
+GET http://localhost:3000/sobre
+
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Kaue",
+    "email": "kaue@email.com"
+}

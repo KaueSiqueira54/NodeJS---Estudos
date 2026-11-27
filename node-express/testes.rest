@@ -1,0 +1,25 @@
+@baseURL = http://localhost:3000
+
+### GET
+GET {{baseURL}}/produtos
+
+### POST
+POST {{baseURL}}/produtos
+Content-Type: application/json
+
+{
+    "nome": "Novo produto",
+    "preco": "59.99"
+}
+
+### PUT
+PUT {{baseURL}}/produtos/50
+Content-Type: application/json
+
+{
+    "nome": "Produto Atualizado",
+    "preco": "150.00"
+}
+
+### Delete
+DELETE {{baseURL}}/produtos/1

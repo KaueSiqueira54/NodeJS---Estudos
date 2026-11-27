@@ -1,0 +1,6 @@
+###
+GET http://localhost:3000/usuarios/1
+
+### Requisição com queryStrings
+
+GET  http://localhost:3000/produtos?categoria=eletronicos&precoMaximo=1000
